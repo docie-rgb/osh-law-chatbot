@@ -150,7 +150,7 @@
 
 ## 11. 결정 필요
 
-- `[결정 필요]` GitHub 저장소 이름·공개 여부 — 공개·배포는 별도 승인 후 진행.
+- ~~GitHub 저장소 이름·공개 여부~~ → **결정(2026-12-03):** 공개 저장소 `docie-rgb/osh-law-chatbot`, GitHub Pages https://docie-rgb.github.io/osh-law-chatbot/ 로 배포.
 - `[결정 필요]` 기본 엔진: 수업용 Colab vLLM vs 로컬 Ollama(앱은 둘 다 지원).
 - `[결정 필요]` 고시(안전보건교육규정 등) 수록 여부 — 이번 범위 밖. 요청이 많으면 다음 판에서 검토.
 
