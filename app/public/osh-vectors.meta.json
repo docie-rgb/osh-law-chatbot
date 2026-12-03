@@ -1,0 +1,1 @@
+{"model":"onnx-community/embeddinggemma-300m-ONNX/model_no_gather_q4.onnx","dim":768,"n":1733,"dtype":"int8","pooling":"mean+L2","builtAt":"2026-12-03T06:29:32.351Z"}

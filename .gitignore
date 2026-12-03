@@ -1,0 +1,12 @@
+node_modules/
+app/.model-cache/
+app/dist/
+app/public/question-vector.json
+*.log
+# 다시 만들 수 있는 대용량 중간 산출물 (README 8. 재현)
+data/raw/byl/xhtml/
+data/raw/byl/pdf/
+data/embed-cache/
+data/vectors-q4/
+data/embed-bench-ref.json
+.claude/
